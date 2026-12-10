@@ -11,7 +11,7 @@
 </p>
 
 <img src="assets/label-work.svg" width="100%" alt="Selected work">
-<a href="https://mosmond.dev"><img src="assets/work-agent-smith.svg" width="100%" alt="Agent Smith: an autonomous agent that writes and runs code in a sandbox. Python, MCP, LLM API."></a>
+<a href="https://github.com/Swevvennn/Agent-Smith"><img src="assets/work-agent-smith.svg" width="100%" alt="Agent Smith: an autonomous agent that writes and runs code in a sandbox. Python, MCP, LLM API."></a>
 <a href="https://github.com/Swevvennn/RAGe-Against-The-Machine"><img src="assets/work-rage.svg" width="100%" alt="RAGe Against the Machine: a full RAG pipeline for querying entire codebases. Python, LLM, indexing."></a>
 <a href="https://github.com/Swevvennn/Call-Me-Maybe"><img src="assets/work-call-me-maybe.svg" width="100%" alt="Call Me Maybe: natural language into typed calls, by constrained decoding. Python, PyTorch."></a>
 <a href="https://github.com/Swevvennn/The-Answer-Protocol"><img src="assets/work-answer-protocol.svg" width="100%" alt="The Answer Protocol: a real-time, shared-world text adventure over TCP. Rust, networking."></a>
